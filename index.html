@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>L'Atelier Sucré Voyage | Confeitaria fina em Bauru</title>
+<meta name="description" content="Macarons, tartelete de brigadeiro, tortinha de morango e doces finos em Bauru. Peça pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gilda+Display&family=Albert+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--teal:#0e3e48;--teal2:#082b33;--sign:#2bb7cc;--rosa:#f1c4d2;--rosa2:#b23d68;--marfim:#fbf8f4;--areia:#efe6dc;--tx:#26201f}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font-family:'Albert Sans',sans-serif;color:var(--tx);background:var(--marfim);line-height:1.55;font-size:17px}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:'Gilda Display',serif;font-weight:400;line-height:1.05}
+.w{width:min(1120px,100% - 40px);margin-inline:auto}
+section{padding:72px 0}
+.kick{font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;margin-bottom:14px;color:var(--rosa2)}
+.dark .kick{color:var(--rosa)}
+h2{font-size:clamp(34px,6vw,56px);margin-bottom:18px}
+.bt{display:inline-block;background:var(--rosa2);color:#fff;text-decoration:none;font-weight:600;padding:14px 22px;border-radius:4px;font-size:16px}
+.bt.sign{background:var(--sign);color:var(--teal2)}
+.dark{background:var(--teal);color:#f3ecea}
+/* topo */
+.top{padding:0;background:var(--teal2);color:#fff}
+.top .fig{position:relative;aspect-ratio:4/3.3}
+.top .fig img{width:100%;height:100%;object-fit:cover}
+.top .tx{padding:36px 20px 52px;width:min(1120px,100%);margin-inline:auto}
+.top h1{font-size:clamp(46px,12vw,104px);margin-bottom:16px}
+.top h1 em{font-style:normal;color:var(--rosa)}
+.top p.lead{max-width:34em;color:#e6dcda;margin-bottom:26px}
+.top .bts{display:flex;gap:12px;flex-wrap:wrap}
+.top .nota{margin-top:26px;font-size:14px;color:var(--rosa)}
+.arcos{height:26px;background:radial-gradient(circle at 20px 0,var(--rosa) 18px,transparent 19px) 0 0/40px 26px repeat-x var(--teal2)}
+@media(min-width:900px){.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);min-height:min(900px,100vh)}.top .fig{order:2;aspect-ratio:auto;min-height:620px}.top .tx{align-self:center;padding:60px 56px 60px max(20px,calc((100vw - 1120px)/2));width:100%}}
+/* faixa */
+.faixa{background:var(--sign);color:var(--teal2);padding:26px 0;text-align:center}
+.faixa b{font-family:'Gilda Display',serif;font-weight:400;font-size:clamp(28px,5vw,44px)}
+.faixa span{display:block;font-size:15px;font-weight:600}
+/* vitrine */
+.grid{display:grid;grid-template-columns:minmax(0,1fr);gap:28px}
+.card{background:#fff;border:1px solid #e7ddd2;box-shadow:6px 6px 0 var(--rosa);min-width:0}
+.cf{aspect-ratio:4/4.4}.cf .pic,.cf img{width:100%;height:100%;object-fit:cover}
+.ct{padding:22px}.ct h3{font-size:28px;margin-bottom:8px}.ct p{margin-bottom:18px;color:#4b4240}
+@media(min-width:700px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.card:last-child{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr}.card:last-child .cf{aspect-ratio:auto;min-height:340px}.card:last-child .ct{align-self:center}}
+/* a casa */
+.casa .g{display:grid;gap:28px;grid-template-columns:minmax(0,1fr);align-items:center}
+.casa .ft{aspect-ratio:1/1}.casa .ft .pic,.casa .ft img{width:100%;height:100%;object-fit:cover}
+.casa p.fr{font-family:'Gilda Display',serif;font-size:clamp(26px,4.4vw,38px);line-height:1.2;margin-bottom:18px}
+.casa dl{margin-top:20px;display:grid;gap:6px;font-size:16px}
+.casa dt{font-weight:700;color:var(--rosa)}
+@media(min-width:800px){.casa .g{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px}}
+/* galeria */
+.gal{display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.gal .it{min-width:0;aspect-ratio:3/4}.gal .it .pic,.gal img{width:100%;height:100%;object-fit:cover}
+.gal .it.l{grid-column:1/-1;aspect-ratio:16/10}
+@media(min-width:800px){.gal{grid-template-columns:repeat(4,minmax(0,1fr))}.gal .it.l{grid-column:span 2;aspect-ratio:auto}}
+/* depoimentos */
+.dep{background:var(--rosa)}
+.deps{display:grid;gap:22px;grid-template-columns:minmax(0,1fr)}
+.dp{background:var(--marfim);padding:28px;border-top:6px solid var(--rosa2)}
+.dp q{display:block;quotes:none;font-family:'Gilda Display',serif;font-size:22px;line-height:1.35;margin-bottom:16px}
+.dp small{font-size:14px;font-weight:600;color:var(--rosa2)}
+@media(min-width:800px){.deps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* pedido */
+.ped form{background:var(--teal2);padding:26px;max-width:640px;border:1px solid #1d5a67}
+.ped fieldset{border:0;padding:0;display:grid;gap:10px;margin-bottom:18px}
+.ped legend{font-family:'Gilda Display',serif;font-size:26px;margin-bottom:12px;color:#fff}
+.ped label{display:block;padding:12px 14px;border:1px solid #3a7280;cursor:pointer;color:#f3ecea}
+.ped label input{margin-right:10px;accent-color:var(--sign)}
+.ped label:has(input[type=checkbox]:checked){background:var(--sign);color:var(--teal2);border-color:var(--sign);font-weight:600}
+.ped label:has(:focus-visible){outline:3px solid var(--rosa);outline-offset:2px}
+.ped input[type=text]{width:100%;padding:12px;margin-top:8px;border:1px solid #3a7280;background:#fff;color:var(--tx);font:inherit}
+.ped [data-msg]{margin:16px 0;padding:14px;background:#0a333b;border-left:4px solid var(--sign);font-size:15px;color:#e6dcda}
+.ped .bt{background:var(--sign);color:var(--teal2)}
+/* duvidas */
+details{border-bottom:1px solid #d9cdbf;padding:18px 0;max-width:760px}
+summary{font-family:'Gilda Display',serif;font-size:22px;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";float:right;color:var(--rosa2)}details[open] summary::after{content:"–"}
+details p{margin-top:10px;color:#4b4240}
+/* horario */
+.hor .g{display:grid;gap:30px;grid-template-columns:minmax(0,1fr)}
+.hor ul{list-style:none;padding:0;max-width:420px}
+.hor li{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid #2c6573}
+@media(min-width:800px){.hor .g{grid-template-columns:repeat(2,minmax(0,1fr))}}
+footer{background:var(--teal2);color:#cbbfbd;padding:34px 20px 120px;text-align:center;font-size:14px}
+.fixo{position:fixed;left:16px;right:16px;bottom:16px;z-index:9;text-align:center;transform:translateY(170%);transition:transform .35s}
+.fixo.on{transform:none}
+@media(min-width:900px){.fixo{left:auto;width:auto}}
+@media(prefers-reduced-motion:reduce){.fixo{transition:none}}
+</style></head><body>
+<header class="top">
+ <div class="fig"><img src="img/hero.jpg" alt="Tartelete de brigadeiro da L'Atelier Sucré" fetchpriority="high"></div>
+ <div class="tx">
+  <p class="kick" data-abre="0" style="color:var(--rosa)">Confeitaria fina · Bauru</p>
+  <h1 data-abre="1">L'Atelier <em>Sucré</em> Voyage</h1>
+  <p class="lead" data-abre="2">Macarons, tartelete de brigadeiro, tortinha de morango e doces finos numa loja branca de vitrines iluminadas.</p>
+  <div class="bts" data-abre="3" data-cta-topo><a data-btn class="bt sign" href="#vitrine">Ver a vitrine</a><a data-btn class="bt" href="#pedido">Monte o seu pedido</a></div>
+  <p class="nota" data-abre="4">Nota 4,8 no Google · 476 avaliações</p>
+ </div>
+</header>
+<div class="arcos"></div>
+<div class="faixa"><b>4,8 de 5</b><span>476 avaliações no Google</span></div>
+
+<section id="vitrine"><div class="w">
+ <p class="kick">A vitrine</p><h2>Escolha o seu doce</h2>
+ <p style="max-width:34em;margin-bottom:34px">Toque em pedir e a mensagem já vai pronta para o WhatsApp. Os valores a gente passa na conversa.</p>
+ <div class="grid"><article class="card" data-entra="sobe"><div class="cf" data-entra="foto"><div class="pic"><img src="img/brig.jpg" alt="Tartelete de brigadeiro" loading="lazy"></div></div><div class="ct"><h3>Tartelete de brigadeiro</h3><p>Base de tartelete com creme de chocolate e três brigadeiros cobertos de granulado.</p><a data-btn class="bt" href="https://wa.me/5514996617577?text=Oi%2C%20L%27Atelier%20Sucr%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20pedir%20o%20tartelete%20de%20brigadeiro.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="sobe"><div class="cf" data-entra="foto"><div class="pic"><img src="img/mac.jpg" alt="Macarons" loading="lazy"></div></div><div class="ct"><h3>Macarons</h3><p>Fileiras de macarons em chocolate, amarelo, rosa e lilás.</p><a data-btn class="bt" href="https://wa.me/5514996617577?text=Oi%2C%20L%27Atelier%20Sucr%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20pedir%20macarons.%20Quais%20cores%20t%C3%AAm%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="sobe"><div class="cf" data-entra="foto"><div class="pic"><img src="img/tort.jpg" alt="Tortinha de morango" loading="lazy"></div></div><div class="ct"><h3>Tortinha de morango</h3><p>Morangos frescos e chantilly sobre a massa dourada, com um disco rosa de enfeite.</p><a data-btn class="bt" href="https://wa.me/5514996617577?text=Oi%2C%20L%27Atelier%20Sucr%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20pedir%20a%20tortinha%20de%20morango.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="sobe"><div class="cf" data-entra="foto"><div class="pic"><img src="img/bomb.jpg" alt="Doces finos e bombons" loading="lazy"></div></div><div class="ct"><h3>Doces finos e bombons</h3><p>Bombons e doces finos de cobertura de pistache, cacau e granulado, na vitrine.</p><a data-btn class="bt" href="https://wa.me/5514996617577?text=Oi%2C%20L%27Atelier%20Sucr%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20pedir%20doces%20finos%20e%20bombons.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="sobe"><div class="cf" data-entra="foto"><div class="pic"><img src="img/vit-esq.jpg" alt="Macarons em degradê" loading="lazy"></div></div><div class="ct"><h3>Macarons em degradê</h3><p>Macarons enfileirados em degradê de cores na vitrine refrigerada.</p><a data-btn class="bt" href="https://wa.me/5514996617577?text=Oi%2C%20L%27Atelier%20Sucr%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20pedir%20macarons%20em%20v%C3%A1rias%20cores.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article></div>
+</div></section>
+
+<section class="dark casa"><div class="w g">
+ <div class="ft" data-entra="foto"><div class="pic"><img src="img/fachada.jpg" alt="Fachada da loja à noite" loading="lazy"></div></div>
+ <div>
+  <p class="kick">A loja</p>
+  <p class="fr" data-palavras>Uma casa branca de vitrines acesas, com letreiro azul-turquesa e cortinas rosa.</p>
+  <dl><dt>Endereço</dt><dd>R. Gustavo Maciel, 26-60, loja 7, Jardim Estoril IV, Bauru - SP</dd>
+  <dt>WhatsApp</dt><dd>(14) 99661-7577</dd></dl>
+ </div>
+</div></section>
+
+<section><div class="w">
+ <p class="kick">Galeria</p><h2>De perto</h2>
+ <div class="gal">
+  <div class="it l" data-entra="foto"><div class="pic"><img src="img/mac-rosa.jpg" alt="Macarons rosa e lilás" loading="lazy"></div></div>
+  <div class="it" data-entra="foto"><div class="pic"><img src="img/brig-topo.jpg" alt="Brigadeiros com granulado" loading="lazy"></div></div>
+  <div class="it" data-entra="foto"><div class="pic"><img src="img/tort-topo.jpg" alt="Morangos e chantilly" loading="lazy"></div></div>
+  <div class="it" data-entra="foto"><div class="pic"><img src="img/vit2.jpg" alt="Vitrine de doces finos" loading="lazy"></div></div>
+  <div class="it" data-entra="foto"><div class="pic"><img src="img/vit.jpg" alt="Vitrine de macarons" loading="lazy"></div></div>
+  <div class="it l" data-entra="foto"><div class="pic"><img src="img/mac-amarelo.jpg" alt="Macarons chocolate e amarelo" loading="lazy"></div></div>
+  <div class="it" data-entra="foto"><div class="pic"><img src="img/vitrines.jpg" alt="Vitrines da loja" loading="lazy"></div></div>
+  <div class="it" data-entra="foto"><div class="pic"><img src="img/bomb.jpg" alt="Bombons na vitrine" loading="lazy"></div></div>
+ </div>
+</div></section>
+
+<section class="dep"><div class="w">
+ <p class="kick">Depoimentos</p><h2>Quem deu 5 estrelas</h2>
+ <div class="deps">
+  <div class="dp" data-entra="sobe"><q>Tudo muito bom! Doces deliciosos, bebidas impecáveis e um ambiente super charmoso e agradável. Atendimento impecável. Vale muito a pena conhecer!</q><small>Luciano, no Google</small></div>
+  <div class="dp" data-entra="sobe"><q>Achei simplesmente " le plus délicat " !!! Que bom gosto pra Bauru! Um ambiente charmoso, delicado, quase um sonho, ótimo pra aquela conversa entre as meninas!!! E os doces??? Esqueça sua dieta, e se joga na felicidade!!! Café? Capuccino? Super recomendo, vale a pena conhecer!!!</q><small>Nathalia M., no Google</small></div>
+ </div>
+</div></section>
+
+<section class="dark ped" id="pedido"><div class="w">
+ <p class="kick">Monte o pedido</p><h2>O que vai hoje?</h2>
+ <form data-pedido="5514996617577" data-oi="Oi, L'Atelier Sucré! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?">
+  <fieldset><legend>Marque o que quer</legend>
+   <label><input type="checkbox" value="macarons" checked>Macarons</label>
+   <label><input type="checkbox" value="tartelete de brigadeiro">Tartelete de brigadeiro</label>
+   <label><input type="checkbox" value="tortinha de morango">Tortinha de morango</label>
+   <label><input type="checkbox" value="doces finos e bombons">Doces finos e bombons</label>
+  </fieldset>
+  <label for="det" style="border:0;padding:0 0 4px">Algum detalhe? (opcional)</label>
+  <input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+  <p data-msg aria-live="polite">Oi, L'Atelier Sucré! Vim pelo site e quero fazer um pedido.</p>
+  <a data-btn data-envia class="bt" href="https://wa.me/5514996617577" target="_blank" rel="noopener">Enviar no WhatsApp</a>
+ </form>
+</div></section>
+
+<section><div class="w">
+ <p class="kick">Dúvidas</p><h2>Perguntas rápidas</h2>
+ <details><summary>Como faço o pedido?</summary><p>Marque o que quer em "Monte o pedido" ou toque em pedir no doce. A mensagem vai pronta para o WhatsApp da loja.</p></details>
+ <details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa. Pergunte no WhatsApp.</p></details>
+ <details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp.</p></details>
+ <details><summary>Que horas vocês abrem?</summary><p>De segunda a sábado, das 11h às 19h. Domingo fechado.</p></details>
+ <details><summary>Dá para ir até a loja?</summary><p>Dá sim: R. Gustavo Maciel, 26-60, loja 7, Jardim Estoril IV, Bauru - SP.</p></details>
+</div></section>
+
+<section class="dark hor"><div class="w g">
+ <div><p class="kick">Horário</p><h2>Segunda a sábado</h2>
+ <ul><li><span>Segunda a sexta</span><b>11h às 19h</b></li><li><span>Sábado</span><b>11h às 19h</b></li><li><span>Domingo</span><b>Fechado</b></li></ul></div>
+ <div><p class="kick">Onde</p><h2>Venha conhecer</h2><p style="margin-bottom:20px">R. Gustavo Maciel, 26-60, loja 7<br>Jardim Estoril IV, Bauru - SP, 17016-200</p><a data-btn class="bt sign" href="https://maps.google.com/?cid=13532521294606160572" target="_blank" rel="noopener">Abrir no mapa</a></div>
+</div></section>
+<footer>L'Atelier Sucré Voyage · Bauru - SP</footer>
+<a data-btn class="bt fixo" id="fx" href="https://wa.me/5514996617577?text=Oi%2C%20L%27Atelier%20Sucr%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+<script>addEventListener('scroll',()=>document.getElementById('fx').classList.toggle('on',scrollY>700),{passive:true})</script>
+<script src="kit.js" defer></script>
+<!-- contador-nx --><script>(function(){if(window.__nx)return;window.__nx=1;try{if(/[?&]eu=1/.test(location.search))localStorage.nxEu=1;if(localStorage.nxEu||navigator.webdriver)return}catch(_){}
+var U='https://script.google.com/macros/s/AKfycbyFytInwyWP-kM-YPjTfCUeLyS7k-RDUWj7mnm_q9KVO40GN4NDI3y2jcAiJPwiyg-n/exec',s=location.pathname.split('/')[1]||location.hostname,t0=Date.now(),mx=0,id=Math.random().toString(36).slice(2,10),a=/Mobi|Android|iPhone/i.test(navigator.userAgent)?'celular':'pc',fim=0;
+function rol(){var h=document.documentElement;mx=Math.max(mx,Math.min(100,Math.round((scrollY+innerHeight)/Math.max(1,h.scrollHeight)*100)))}
+function env(e){var q='?s='+encodeURIComponent(s)+'&e='+e+'&t='+Math.round((Date.now()-t0)/1000)+'&r='+mx+'&id='+id+'&a='+a;try{if(!navigator.sendBeacon(U+q))throw 0}catch(_){try{fetch(U+q,{method:'POST',mode:'no-cors',keepalive:true})}catch(_){}}}
+addEventListener('scroll',rol,{passive:true});rol();env('abriu');
+function sai(){if(fim)return;fim=1;rol();env('saiu')}
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')sai();else fim=0});addEventListener('pagehide',sai)})();</script>
+</body></html>
